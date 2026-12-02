@@ -248,6 +248,7 @@ https://huarun.win/servers/mintyx
 https://huarun.win/subscription-tools/tower
 https://huarun.win/subscription-tools/sub-store
 https://huarun.win/subscription-tools/subs-free
+https://huarun.win/subscription-tools/clash-assist
 https://huarun.win/rules/blackmatrix7-rules
 https://huarun.win/rules/sukka-ruleset
 https://huarun.win/rules/meta-rules-dat
