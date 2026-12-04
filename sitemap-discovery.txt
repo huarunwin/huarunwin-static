@@ -219,6 +219,7 @@ https://huarun.win/apps/sockrocket
 https://huarun.win/apps/clashnova
 https://huarun.win/apps/clashnova-mobile
 https://huarun.win/apps/arkclash
+https://huarun.win/apps/crossbow
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
@@ -757,3 +758,4 @@ https://huarun.win/wiki/nekobox-next
 https://huarun.win/wiki/clashnova
 https://huarun.win/wiki/clashnova-mobile
 https://huarun.win/wiki/arkclash
+https://huarun.win/wiki/crossbow
