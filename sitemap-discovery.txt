@@ -222,6 +222,8 @@ https://huarun.win/apps/arkclash
 https://huarun.win/apps/crossbow
 https://huarun.win/apps/aestate
 https://huarun.win/apps/maofan
+https://huarun.win/apps/netwatch
+https://huarun.win/apps/beszel
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
@@ -764,3 +766,5 @@ https://huarun.win/wiki/arkclash
 https://huarun.win/wiki/crossbow
 https://huarun.win/wiki/aestate
 https://huarun.win/wiki/maofan
+https://huarun.win/wiki/netwatch
+https://huarun.win/wiki/beszel
