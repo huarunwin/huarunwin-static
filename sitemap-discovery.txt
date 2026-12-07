@@ -224,6 +224,7 @@ https://huarun.win/apps/maofan
 https://huarun.win/apps/netwatch
 https://huarun.win/apps/beszel
 https://huarun.win/apps/fluxway
+https://huarun.win/apps/linker
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
