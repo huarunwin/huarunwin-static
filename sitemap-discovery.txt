@@ -253,6 +253,7 @@ https://huarun.win/servers/m-ui
 https://huarun.win/servers/mintyx
 https://huarun.win/servers/ip-sentinel
 https://huarun.win/servers/resin
+https://huarun.win/servers/celerity-panel
 https://huarun.win/subscription-tools/tower
 https://huarun.win/subscription-tools/sub-store
 https://huarun.win/subscription-tools/subs-free
