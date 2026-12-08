@@ -169,7 +169,6 @@ https://huarun.win/apps/susi-connect
 https://huarun.win/apps/bclient
 https://huarun.win/apps/wisp
 https://huarun.win/apps/xrayclient
-https://huarun.win/apps/pixel-proxy
 https://huarun.win/apps/nekobox-for-harmony
 https://huarun.win/apps/hey
 https://huarun.win/apps/swell-box
