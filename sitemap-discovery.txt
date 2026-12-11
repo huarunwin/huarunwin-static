@@ -226,6 +226,12 @@ https://huarun.win/apps/fluxway
 https://huarun.win/apps/linker
 https://huarun.win/apps/v2pn
 https://huarun.win/apps/waygate
+https://huarun.win/apps/brook
+https://huarun.win/apps/fqnews
+https://huarun.win/apps/v2ray-vpn
+https://huarun.win/apps/tor-browser
+https://huarun.win/apps/lantern
+https://huarun.win/apps/psiphon
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
@@ -257,6 +263,7 @@ https://huarun.win/servers/ip-sentinel
 https://huarun.win/servers/resin
 https://huarun.win/servers/celerity-panel
 https://huarun.win/servers/wireguard-install-hwdsl2
+https://huarun.win/servers/fhs-install-v2ray
 https://huarun.win/subscription-tools/tower
 https://huarun.win/subscription-tools/sub-store
 https://huarun.win/subscription-tools/subs-free
@@ -293,8 +300,12 @@ https://huarun.win/rules/iran-sing-box-rules
 https://huarun.win/rules/iran-clash-rules
 https://huarun.win/rules/lowertop-shadowrocket
 https://huarun.win/rules/override-rules
+https://huarun.win/rules/sstap-rule
 https://huarun.win/articles
 https://huarun.win/articles/flclash-install-failed
 https://huarun.win/articles/huarunwin-repackage-apk
 https://huarun.win/articles/flclash-proxy-chain
 https://huarun.win/articles/3x-ui-reality-vision
+https://huarun.win/articles/v2rayn-proxy-chain
+https://huarun.win/articles/home-devices-proxy
+https://huarun.win/articles/portable-browser-bundles
