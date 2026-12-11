@@ -1,0 +1,1 @@
+import{r as e}from"./framework-D_rUT4EX.js";import{t}from"./createLucideIcon-CLApvFWr.js";var n=t(`arrow-up-right`,[[`path`,{d:`M7 7h10v10`,key:`1tivn9`}],[`path`,{d:`M7 17 17 7`,key:`1vkiza`}]]),r=e();function i({children:e,href:t,...n}){return(0,r.jsx)(`a`,{href:t,...n,children:e})}export{n,i as t};
