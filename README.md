@@ -6,7 +6,7 @@
 
 根页面对应 index.html，其他页面按原路径追加 .html。图片与其他公开资源保持原路径。客户端使用 https://raw.githubusercontent.com/huarunwin/huarunwin-static/main/ 读取文件，按原网站 URL 解析链接。镜像排除后台页面、独立的 .rsc 文件、源码映射、Worker、构建报告和凭据。购买、下载、纠错及其他在线交互使用原网站或第三方入口。
 
-镜像包含本次构建的机场和 VPS 筛选索引及动态分页数据。原站为缓存的旧页面保留对应资源十四天。
+镜像包含本次构建的脚本、样式、机场和 VPS 筛选索引及动态分页数据。原站为缓存的旧页面保留对应资源十四天。明信片使用 WebP 展示模板，不重复收录对应的两份制作原图。
 
 airport-purchases.json 保存本次发布的机场购买路径及对应的最终公开地址，供 huarunwin.github.io 生成直达链接。
 

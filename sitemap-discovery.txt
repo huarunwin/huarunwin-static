@@ -233,6 +233,7 @@ https://huarun.win/apps/tor-browser
 https://huarun.win/apps/lantern
 https://huarun.win/apps/psiphon
 https://huarun.win/apps/hopiris
+https://huarun.win/apps/hacbox
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
