@@ -267,11 +267,13 @@ https://huarun.win/servers/resin
 https://huarun.win/servers/celerity-panel
 https://huarun.win/servers/wireguard-install-hwdsl2
 https://huarun.win/servers/fhs-install-v2ray
+https://huarun.win/servers/cfpilot
 https://huarun.win/subscription-tools/tower
 https://huarun.win/subscription-tools/sub-store
 https://huarun.win/subscription-tools/subs-free
 https://huarun.win/subscription-tools/clash-assist
 https://huarun.win/subscription-tools/airport-manager
+https://huarun.win/subscription-tools/singbox-confgen
 https://huarun.win/rules/blackmatrix7-rules
 https://huarun.win/rules/sukka-ruleset
 https://huarun.win/rules/meta-rules-dat
