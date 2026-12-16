@@ -238,6 +238,8 @@ https://huarun.win/apps/lgclash
 https://huarun.win/apps/immortalwrt
 https://huarun.win/apps/sail
 https://huarun.win/apps/usque
+https://huarun.win/apps/clash-meta
+https://huarun.win/apps/flclash-lite
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
@@ -310,6 +312,8 @@ https://huarun.win/rules/iran-clash-rules
 https://huarun.win/rules/lowertop-shadowrocket
 https://huarun.win/rules/override-rules
 https://huarun.win/rules/sstap-rule
+https://huarun.win/rules/app2smile-rules
+https://huarun.win/rules/maasea-sgmodule
 https://huarun.win/articles
 https://huarun.win/articles/flclash-install-failed
 https://huarun.win/articles/huarunwin-repackage-apk
