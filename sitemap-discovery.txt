@@ -243,6 +243,9 @@ https://huarun.win/apps/flclash-lite
 https://huarun.win/apps/clash-lite-desktop
 https://huarun.win/apps/pharos-pro-for-android
 https://huarun.win/apps/kova
+https://huarun.win/apps/rover
+https://huarun.win/apps/pure-clash
+https://huarun.win/apps/serylane
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
