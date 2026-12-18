@@ -241,6 +241,7 @@ https://huarun.win/apps/usque
 https://huarun.win/apps/clash-meta
 https://huarun.win/apps/flclash-lite
 https://huarun.win/apps/clash-lite-desktop
+https://huarun.win/apps/pharos-pro-for-android
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
