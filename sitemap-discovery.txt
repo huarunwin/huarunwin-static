@@ -17,6 +17,8 @@ https://huarun.win/core/meow-rs
 https://huarun.win/core/sing-box
 https://huarun.win/core/xray
 https://huarun.win/core/v2ray
+https://huarun.win/core/shoes
+https://huarun.win/core/concord
 https://huarun.win/core/native
 https://huarun.win/core/unknown
 https://huarun.win/open-source
@@ -246,6 +248,14 @@ https://huarun.win/apps/kova
 https://huarun.win/apps/rover
 https://huarun.win/apps/pure-clash
 https://huarun.win/apps/serylane
+https://huarun.win/apps/flycat
+https://huarun.win/apps/noctur
+https://huarun.win/apps/hop
+https://huarun.win/apps/goclashz
+https://huarun.win/apps/zephyr
+https://huarun.win/apps/murge
+https://huarun.win/apps/zarp
+https://huarun.win/apps/flexclash
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
