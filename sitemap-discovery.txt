@@ -256,6 +256,8 @@ https://huarun.win/apps/zephyr
 https://huarun.win/apps/murge
 https://huarun.win/apps/zarp
 https://huarun.win/apps/flexclash
+https://huarun.win/apps/nikki-concord
+https://huarun.win/apps/carbon
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
