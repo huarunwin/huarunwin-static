@@ -258,6 +258,11 @@ https://huarun.win/apps/zarp
 https://huarun.win/apps/flexclash
 https://huarun.win/apps/nikki-concord
 https://huarun.win/apps/carbon
+https://huarun.win/apps/clashmax
+https://huarun.win/apps/lumaroute
+https://huarun.win/apps/clashhalo
+https://huarun.win/apps/proxycat
+https://huarun.win/apps/swihomo
 https://huarun.win/servers/3x-ui
 https://huarun.win/servers/x-ui-alireza0
 https://huarun.win/servers/s-ui
